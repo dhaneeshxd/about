@@ -1,0 +1,251 @@
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DK 's Portfolio</title>
+
+    <link rel="icon" type="image/svg+xml" href='data:image/svg+xml,
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+        <rect width="64" height="64" rx="10" fill="white"/>
+        <text x="50%" y="56%" font-size="34" font-family="Inter, Arial"
+              font-weight="800" text-anchor="middle" fill="#0a84ff">
+          DK
+        </text>
+      </svg>'>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth;
+            height: 100%;
+            overflow-y: scroll;
+            overflow-x: hidden;
+            scrollbar-width: none;
+            -ms-overflow-style: none
+        }
+
+        html::-webkit-scrollbar {
+            display: none
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", system-ui;
+            background: #ffffff;
+            color: #1d1d1f;
+            height: 100%;
+            overflow-x: hidden;
+            overflow-y: scroll;
+            scrollbar-width: none;
+            -ms-overflow-style: none
+        }
+
+        body::-webkit-scrollbar {
+            display: none
+        }
+
+        .section {
+            min-height: 90vh;
+            padding: 80px 22px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 30px
+        }
+
+        .hero {
+            min-height: 90vh
+        }
+
+        .gradient-title {
+            background: linear-gradient(105deg, #0a84ff, #4da3ff, #ff9f0a, #ff9500);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            font-weight: 800;
+            font-size: clamp(3rem, 8vw, 5rem);
+            text-align: center
+        }
+
+        .subtitle {
+            font-size: clamp(1.2rem, 2.6vw, 1.6rem);
+            opacity: .9;
+            text-align: center
+        }
+
+        .card {
+            position: relative;
+            max-width: 900px;
+            width: 100%;
+            padding: 36px 38px;
+            border-radius: 30px;
+            background: #fafafa;
+            border: 1px solid rgba(0, 0, 0, .08);
+            will-change: transform;
+            transition: transform .35s cubic-bezier(.19, 1, .22, 1), border-color .25s
+        }
+
+        .card:hover {
+            transform: translateY(-6px) scale(1.01);
+            border-color: rgba(0, 0, 0, .12)
+        }
+
+        .card::before {
+            content: "";
+            position: absolute;
+            inset: -3px;
+            border-radius: inherit;
+            background: linear-gradient(120deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .45), rgba(255, 255, 255, 0));
+            opacity: 0;
+            transition: opacity .35s
+        }
+
+        .card:hover::before {
+            opacity: .28
+        }
+
+        .card h2 {
+            text-align: center;
+            font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+            margin-bottom: 10px
+        }
+
+        .card p {
+            text-align: center;
+            font-size: clamp(1.05rem, 2vw, 1.3rem);
+            opacity: .85;
+            line-height: 1.7
+        }
+
+        .list {
+            display: grid;
+            gap: 12px;
+            margin-top: 18px
+        }
+
+        .fade {
+            opacity: 0;
+            transform: translateY(18px);
+            will-change: opacity, transform;
+            transition: opacity .55s ease-out, transform .55s ease-out
+        }
+
+        .fade.show {
+            opacity: 1;
+            transform: translateY(0)
+        }
+
+        a {
+            color: #0a84ff;
+            text-decoration: none
+        }
+
+        a:hover {
+            text-decoration: underline
+        }
+
+        footer {
+            text-align: center;
+            padding: 60px 0 80px;
+            opacity: .55;
+            font-size: 1rem
+        }
+
+        @media (max-width:600px) {
+            .section {
+                min-height: 100vh;
+                padding: 32px 18px;
+                gap: 22px;
+                justify-content: center;
+            }
+
+            .hero {
+                min-height: 100vh;
+            }
+
+            .gradient-title {
+                font-size: 2.1rem;
+                line-height: 1.15;
+                white-space: nowrap;
+            }
+
+            .subtitle {
+                font-size: 1rem;
+            }
+
+            .card {
+                padding: 22px 18px;
+            }
+
+            .card h2 {
+                font-size: 1.35rem;
+            }
+
+            .card p {
+                font-size: 0.95rem;
+                line-height: 1.55;
+            }
+
+            footer {
+                padding: 40px 0 60px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="section hero fade">
+        <h1 class="gradient-title">DHANEESHKUMAR R</h1>
+        <p class="subtitle">Software Engineer - building clean, secure, reliable systems.</p>
+    </section>
+
+    <section class="section fade">
+        <div class="card">
+            <h2>About Me</h2>
+            <p>
+                I’m a software engineer with 3+ years of full stack experience, working with .NET,
+                Angular, React, and cloud platforms. I focus on building secure, high-performance
+                solutions that feel clean and simple to use.
+            </p>
+        </div>
+    </section>
+
+    <section class="section fade">
+        <div class="card">
+            <h2>Technical Skills</h2>
+            <div class="list">
+                <p><strong>Full-Stack:</strong> .NET Core, C#, React, Angular, TypeScript, JavaScript</p>
+                <p><strong>API & Security:</strong> REST, OAuth2, JWT, Encryption</p>
+                <p><strong>Databases:</strong> SQL Server, PostgreSQL, MySQL</p>
+                <p><strong>Automation:</strong> Python, PowerShell, Bash</p>
+                <p><strong>Cloud:</strong> AWS, Azure</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section fade">
+        <div class="card">
+            <h2>Contact</h2>
+            <p><a href="mailto:contactdhaneesh@gmail.com">contactdhaneesh@gmail.com</a></p>
+        </div>
+    </section>
+
+    <footer>
+        No matter what happens, keep walking on the path you believe in.
+    </footer>
+
+    <script>
+        const fades = document.querySelectorAll(".fade");
+        const observer = new IntersectionObserver(entries => { entries.forEach(e => { if (e.isIntersecting) e.target.classList.add("show") }) }, { threshold: .25 });
+        fades.forEach(el => observer.observe(el));
+    </script>
+
+</body>
+
+</html>
